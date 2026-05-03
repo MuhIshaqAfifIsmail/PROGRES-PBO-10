@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    height: 40px;
+    background-color: #8cc3d6;
+}
+
+.container {
+    display: flex;
+    padding: 20px;
+}
+
+.left {
+    width: 20%;
+}
+
+.image-box {
+    width: 100%;
+    height: 250px;
+    background-color: #8cc3d6;
+    display: flex;
+    align-items: top;
+    justify-content: center;
+}
+
+.right {
+    width: 70%;
+    padding-left: 20px;
+}
+
+.tabs {
+    display: flex;
+    border-bottom: 1px solid #aaa;
+}
+
+.tab {
+    padding: 8px 15px;
+    border: 1px solid #aaa;
+    border-bottom: none;
+    background: #ddd;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: white;
+    font-weight: bold;
+}
+
+.content {
+    display: flex;
+    margin-top: 10px;
+}
+
+.content input {
+    flex: 1;
+    padding: 8px;
+}
+
+.content button {
+    padding: 8px 12px;
+}
